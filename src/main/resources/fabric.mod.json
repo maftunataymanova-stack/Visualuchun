@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "pulselite",
+	"id": "modid",
 	"version": "${version}",
 	"name": "PulseLite Visuals",
 	"description": "PulseLite visual va Target HUD mod",
@@ -19,7 +19,7 @@
 			"com.example.ExampleMod"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+			"com.example.client.ExampleModClient"
 		]
 	},
 	"mixins": [
